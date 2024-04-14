@@ -10,8 +10,6 @@
 
 [Advanced]()
 
-# FAQ
-
-
 # Miscellaneous
 [Tips](https://github.com/RockDood/NR6-HAL/wiki/Tips)
+[FAQ]()
