@@ -3,6 +3,8 @@
 
 [Tips](https://github.com/RockDood/NR6-HAL/wiki/Tips)
 
+[FAQ]()
+
 # Module Descriptions
 
 # Setup
@@ -11,7 +13,3 @@
 [Support Services]()
 
 [Advanced]()
-
-# Miscellaneous
-
-[FAQ]()
