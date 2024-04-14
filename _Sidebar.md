@@ -1,15 +1,15 @@
 # Getting Started
-## [Introduction](https://github.com/RockDood/NR6-HAL/wiki/Introduction)
+[Introduction](https://github.com/RockDood/NR6-HAL/wiki/Introduction)
 
 # Module Descriptions
 
 # Setup
-## [Setup]()
-## [Support Services]()
-## [Advanced]()
+[Setup]()
+[Support Services]()
+[Advanced]()
 
 # [Common Issues]()
 
 
 # Miscellaneous
-## [Tips](https://github.com/RockDood/NR6-HAL/wiki/Tips)
+[Tips](https://github.com/RockDood/NR6-HAL/wiki/Tips)
