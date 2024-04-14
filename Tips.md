@@ -4,9 +4,9 @@ Below are some tips for using HAL. Feel free to make suggestions for additional 
 ***
 
 
-* ### Learn the mod with vanilla assets. Don't jump straight into using asset mods like Warhammer, Halo, or Starwars.
+* ### Learn the mod with vanilla assets.
 
-Using those requires a bit more additional setup or disabling some settings for those mods. That of which, when not done just right, grinds everything to a halt and becomes very difficult to know if something isn't configured correctly, something is incompatible, etc.
+Using asset packs such as Warhammer, Halo, or Starwars requires a bit more additional setup or disabling some settings for those mods. When not done correctly, grinds everything to a halt and becomes very difficult to know if something isn't configured correctly, something is incompatible, etc. 
 
 * ### The mod is centered around the vanilla assets.
 
