@@ -4,7 +4,7 @@
   * ## [Module Descriptions]()
 
 * # Setup
-  * ## [Barebones]()
+  * ## [Setup]()
   * ## [Support Services]()
   * ## [Advanced]()
 
