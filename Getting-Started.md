@@ -1,1 +1,3 @@
-Placeholder
+Previously, Rydygier's iteration of HAL was heavily reliant on triggers, variable names, and initializing a large chunk of things via SQF scripts. 
+
+NinjaRider600 later made the mod significantly easier to configure by adding in placeable 3DEN Editor Modules. This wiki is going to largely go over how to configure HAL via the usage of modules. If you would like to configure HAL to be script only (to not create mod dependancies), the manual for when Rydygier created the mod and it's [Setup Instructions](https://www.dropbox.com/s/0u5f8tm6hlp2qwi/HAL%201.22.pdf?dl=0) can still be used.
