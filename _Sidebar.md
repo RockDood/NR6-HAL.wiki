@@ -10,7 +10,7 @@
 
 [Advanced]()
 
-# [FAQ]()
+# FAQ
 
 
 # Miscellaneous
