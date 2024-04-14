@@ -11,5 +11,5 @@
 * # [Common Issues]()
 
 
-* # [Miscellaneous]()
+* # Miscellaneous
   - ## [Tips](https://github.com/RockDood/NR6-HAL/wiki/Tips)
