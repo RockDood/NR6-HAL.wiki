@@ -4,4 +4,4 @@ If you would like to configure HAL to be script only (to not create mod dependan
 
 [NinjaRider600 later made the mod](https://steamcommunity.com/sharedfiles/filedetails/?id=1877858319&searchtext=hal) significantly easier to configure by adding in placeable 3DEN Editor Modules. This wiki is going to largely go over how to configure HAL via the usage of modules. This version of HAL will be referred to as NinjaRider600's HAL (NRHAL for short) for the purposes of this wiki.
 
-Where possible, Portions of the Rydygier's HAL manual will be used here to help get this guide off the ground, while still tweaking it as necessary to be relevant to NRHAL.
+Where possible, Portions of the RHAL manual will be used here to help get this guide off the ground, while still tweaking it as necessary to be relevant to NRHAL.
