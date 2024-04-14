@@ -1,6 +1,7 @@
+* Home
+
 # Getting Started
-* Introduction
-* Tips
+* [Tips](https://github.com/RockDood/NR6-HAL/wiki/Tips)
 
 # Basic Setup
 
