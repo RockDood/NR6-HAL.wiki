@@ -1,5 +1,5 @@
 # Getting Started
-* Foreword
+* Introduction
 * Tips
 
 # Basic Setup
