@@ -10,7 +10,7 @@ Using those requires a bit more additional setup or disabling some settings for 
 
 * ### The mod is centered around the vanilla assets.
 
-The only asset packs that I'm aware of that have a preset configuration (that is likely out of date) for what units can do what is RHS and CUP. 
+The only asset packs that I'm aware of that have a preset configuration (that is likely out of date) for what units can do what is RHS and CUP. Even then, the RHQ lists for those assets are likely out of date.
 
 * ### This Discord is probably the best resource short of a guide by NinjaRider himself.
 
