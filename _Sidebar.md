@@ -1,11 +1,11 @@
 ## [Home](https://github.com/RockDood/NR6-HAL/wiki)
 
-# Getting Started
-* [Tips](https://github.com/RockDood/NR6-HAL/wiki/Tips)
+# * Getting Started
+** [Tips](https://github.com/RockDood/NR6-HAL/wiki/Tips)
 
-# Basic Setup
+# * Basic Setup
 
 
-# Advanced Setup
+# * Advanced Setup
 
 
