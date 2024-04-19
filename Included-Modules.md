@@ -16,7 +16,7 @@
 *  **_Include Squads_**
 
 ## HAL Attributes  
-**_*  Vehicles RTB Refuel/Rearm/Repair_**
+*  **_Vehicles RTB Refuel/Rearm/Repair_**
 
 ## HAL High Commander (Legacy)  
 *  **_High Commander_**
