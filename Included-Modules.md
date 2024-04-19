@@ -1,64 +1,64 @@
 # Module Descriptions
 
 ## HAL Core  
-**_*  HAL Core_**
-**_*  HAL General Settings_**
+*  **_HAL Core_**
+*  **_HAL General Settings_**
 
 ## HAL Commanders  
-**_*  Ammo Drop Ammo Depot_**
-**_*  Commander Behaviour Settings_**
-**_*  Commander Objective Settings_**
-**_*  Commander Personality Settings_**
-**_*  Commander Settings_**
-**_*  Commander Support Settings_**
-**_*  Exclude Squads (Broken)_**
-**_*  HAL Commander_**
-**_*  Include Squads_**
+*  **_Ammo Drop Ammo Depot_**
+*  **_Commander Behaviour Settings_**
+*  **_Commander Objective Settings_**
+*  **_Commander Personality Settings_**
+*  **_Commander Settings_**
+*  **_Commander Support Settings_**
+*  **_Exclude Squads (Broken)_**
+*  **_HAL Commander_**
+*  **_Include Squads_**
 
 ## HAL Attributes  
 **_*  Vehicles RTB Refuel/Rearm/Repair_**
 
 ## HAL High Commander (Legacy)  
-**_*  High Commander_**
-**_*  High Commander Objective_**
-**_*  High Commander Settings_**
-**_*  High Commander Zone_**
+*  **_High Commander_**
+*  **_High Commander Objective_**
+*  **_High Commander Settings_**
+*  **_High Commander Zone_**
 
 ## HAL Objectives  
-**_*  Naval Objective (Simple Mode)_**
-**_*  Objective (Legacy Mode)_**
-**_*  Objective (Simple Mode)_**
+*  **_Naval Objective (Simple Mode)_**
+*  **_Objective (Legacy Mode)_**
+*  **_Objective (Simple Mode)_**
 
 ## HAL Squad Properties  
-**_*  Always Known Enemy_**
-**_*  Always Unknown Enemy_**
-**_*  Ammo Drop_**
-**_*  Assign Close Air Support_**
-**_*  Assign Combat Air Patrol_**
-**_*  Attack Only_**
-**_*  Disable Tasking_**
-**_*  First To Fight_**
-**_*  Never Request Ammo_**
-**_*  Never Request Fuel_**
-**_*  Never Request Medic_**
-**_*  Never Request Repairs_**
-**_*  No Attack Orders_**
-**_*  No Defense Orders_**
-**_*  No Enemy Contact Reports_**
-**_*  No Flanking Orders_**
-**_*  No Recon Orders_**
-**_*  No Transport Requests_**
-**_*  Recon Only_**
-**_*  Set as HQ Bodyguard_**
-**_*  Set Garrison_**
-**_*  Transport Only_**
+*  **_Always Known Enemy_**
+*  **_Always Unknown Enemy_**
+*  **_Ammo Drop_**
+*  **_Assign Close Air Support_**
+*  **_Assign Combat Air Patrol_**
+*  **_Attack Only_**
+*  **_Disable Tasking_**
+*  **_First To Fight_**
+*  **_Never Request Ammo_**
+*  **_Never Request Fuel_**
+*  **_Never Request Medic_**
+*  **_Never Request Repairs_**
+*  **_No Attack Orders_**
+*  **_No Defense Orders_**
+*  **_No Enemy Contact Reports_**
+*  **_No Flanking Orders_**
+*  **_No Recon Orders_**
+*  **_No Transport Requests_**
+*  **_Recon Only_**
+*  **_Set as HQ Bodyguard_**
+*  **_Set Garrison_**
+*  **_Transport Only_**
 
 ## HAL Utilities  
 
-**_*  Commander Front_**
-**_*  Idle Rally Point_**
-**_*  Supports Rally Point_**
-**_*  Withdrawal Rally Point_**
+*  **_Commander Front_**
+*  **_Idle Rally Point_**
+*  **_Supports Rally Point_**
+*  **_Withdrawal Rally Point_**
 
 ## NR6 Tools  
 
