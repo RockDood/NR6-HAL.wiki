@@ -1,17 +1,17 @@
-# HAL Attributes
-## Vehicles RTB Refuel/Rearm/Repair
+## HAL Core
 
-# HAL Commanders
+## HAL Commanders
 ### Ammo Drop Ammo Depot
 
-# HAL Core
+## HAL Attributes
+## Vehicles RTB Refuel/Rearm/Repair
 
-# HAL High Commander
+## HAL High Commander
 
-# HAL Objectives
+## HAL Objectives
 
-# HAL Squad Properties
+## HAL Squad Properties
 
-# HAL Utilities
+## HAL Utilities
 
-# NR6 Tools
+## NR6 Tools
