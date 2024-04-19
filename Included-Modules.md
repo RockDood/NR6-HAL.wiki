@@ -1,68 +1,68 @@
 # Module Descriptions
 
 ## HAL Core  
-*  HAL Core
-*  HAL General Settings
+**_*  HAL Core_**
+**_*  HAL General Settings_**
 
 ## HAL Commanders  
-*  Ammo Drop Ammo Depot
-*  Commander Behaviour Settings
-*  Commander Objective Settings
-*  Commander Personality Settings
-*  Commander Settings
-*  Commander Support Settings
-*  Exclude Squads (Broken)
-*  HAL Commander
-*  Include Squads
+**_*  Ammo Drop Ammo Depot_**
+**_*  Commander Behaviour Settings_**
+**_*  Commander Objective Settings_**
+**_*  Commander Personality Settings_**
+**_*  Commander Settings_**
+**_*  Commander Support Settings_**
+**_*  Exclude Squads (Broken)_**
+**_*  HAL Commander_**
+**_*  Include Squads_**
 
 ## HAL Attributes  
-*  Vehicles RTB Refuel/Rearm/Repair
+**_*  Vehicles RTB Refuel/Rearm/Repair_**
 
 ## HAL High Commander (Legacy)  
-*  High Commander
-*  High Commander Objective
-*  High Commander Settings
-*  High Commander Zone
+**_*  High Commander_**
+**_*  High Commander Objective_**
+**_*  High Commander Settings_**
+**_*  High Commander Zone_**
 
 ## HAL Objectives  
-*  Naval Objective (Simple Mode)
-*  Objective (Legacy Mode)
-*  Objective (Simple Mode)
+**_*  Naval Objective (Simple Mode)_**
+**_*  Objective (Legacy Mode)_**
+**_*  Objective (Simple Mode)_**
 
 ## HAL Squad Properties  
-*  Always Known Enemy
-*  Always Unknown Enemy
-*  Ammo Drop
-*  Assign Close Air Support
-*  Assign Combat Air Patrol
-*  Attack Only
-*  Disable Tasking
-*  First To Fight
-*  Never Request Ammo
-*  Never Request Fuel
-*  Never Request Medic
-*  Never Request Repairs
-*  No Attack Orders
-*  No Defense Orders
-*  No Enemy Contact Reports
-*  No Flanking Orders
-*  No Recon Orders
-*  No Transport Requests
-*  Recon Only
-*  Set as HQ Bodyguard
-*  Set Garrison
-*  Transport Only
+**_*  Always Known Enemy_**
+**_*  Always Unknown Enemy_**
+**_*  Ammo Drop_**
+**_*  Assign Close Air Support_**
+**_*  Assign Combat Air Patrol_**
+**_*  Attack Only_**
+**_*  Disable Tasking_**
+**_*  First To Fight_**
+**_*  Never Request Ammo_**
+**_*  Never Request Fuel_**
+**_*  Never Request Medic_**
+**_*  Never Request Repairs_**
+**_*  No Attack Orders_**
+**_*  No Defense Orders_**
+**_*  No Enemy Contact Reports_**
+**_*  No Flanking Orders_**
+**_*  No Recon Orders_**
+**_*  No Transport Requests_**
+**_*  Recon Only_**
+**_*  Set as HQ Bodyguard_**
+**_*  Set Garrison_**
+**_*  Transport Only_**
 
 ## HAL Utilities  
 
-*  Commander Front
-*  Idle Rally Point
-*  Supports Rally Point
-*  Withdrawal Rally Point
+**_*  Commander Front_**
+**_*  Idle Rally Point_**
+**_*  Supports Rally Point_**
+**_*  Withdrawal Rally Point_**
 
 ## NR6 Tools  
 
-*  Asset Compiler
+*  **_Asset Compiler_**
 
 ## RHQ Modules  
 All of these are prefaced with "HAL RHQ". These modules only take what is synchronized with them and adds them to their associated array so that all HAL commanders in the mission are aware of unit/vehicle capabilities. They work off of entity classname. A vehicle/unit only needs to be assigned once regardless of side *unless the vehicle/unit has a different name for the given side.  
