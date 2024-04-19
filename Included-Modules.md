@@ -69,34 +69,34 @@ All of these are prefaced with "HAL RHQ". These modules only take what is synchr
 
 This means that a civilian van that gets classified as a Soft Vehicle and an Unarmed Cargo Vehicle only needs to be assigned once if that same exact classname for the vehicle shows up for a guerilla faction.  
 
-*  **AA Infantry**  
+*  **_AA Infantry_**  
 Placeholder Text
-*  **Aircraft**
-*  **All Infantry**
-*  **Ammo Supports**
-*  **Artillery**
-*  **AT Infantry**
-*  **Boats**
-*  **Cargo Vehicles**
-*  **Crewmembers**
-*  **Forward Observers**
-*  **Fuel Supports**
-*  **Ground Attack Aircraft**
-*  **Heavy Armor**
-*  **Light Armor**
-*  **Light AT Armor**
-*  **Medical Supports**
-*  **Medium Armor**
-*  **Recon**
-*  **Recon Aircraft**
-*  **Repair Supports**
-*  **Rocket Artillery**
-*  **Snipers**
-*  **Soft Vehicles**
-*  **Spec Ops (Broken)**
-*  **Static AA**
-*  **Static AT**
-*  **Static Weapons**
-*  **Supports**
-*  **Unarmed Aircraft**
-*  **Unarmed Cargo Vehicles**
+*  **_Aircraft_**  
+*  **_All Infantry_**  
+*  **_Ammo Supports_**  
+*  **_Artillery_**  
+*  **_AT Infantry_**  
+*  **_Boats_**  
+*  **_Cargo Vehicles_**  
+*  **_Crewmembers_**  
+*  **_Forward Observers_**  
+*  **_Fuel Supports_**  
+*  **_Ground Attack Aircraft_**  
+*  **_Heavy Armor_**  
+*  **_Light Armor_**  
+*  **_Light AT Armor_**  
+*  **_Medical Supports_**  
+*  **_Medium Armor_**  
+*  **_Recon_**  
+*  **_Recon Aircraft_**  
+*  **_Repair Supports_**  
+*  **_Rocket Artillery_**  
+*  **_Snipers_**  
+*  **_Soft Vehicles_**  
+*  **_Spec Ops (Broken)_**  
+*  **_Static AA_**  
+*  **_Static AT_**  
+*  **_Static Weapons_**  
+*  **_Supports_**  
+*  **_Unarmed Aircraft_**  
+*  **_Unarmed Cargo Vehicles_**  
