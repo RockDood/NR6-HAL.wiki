@@ -65,7 +65,8 @@
 ### Asset Compiler
 
 ## RHQ Modules  
-All of these are prefaced with "HAL RHQ". These modules only take what is synchronized with them and adds them to their associated array so that all HAL commanders in the mission are aware of unit/vehicle capabilites. They work off of entity classname. A vehicle/unit only needs to be assigned once regardless of side *unless the vehicle/unit has a different name for the given side.  
+All of these are prefaced with "HAL RHQ". These modules only take what is synchronized with them and adds them to their associated array so that all HAL commanders in the mission are aware of unit/vehicle capabilities. They work off of entity classname. A vehicle/unit only needs to be assigned once regardless of side *unless the vehicle/unit has a different name for the given side.  
+
 This means that a civilian van that gets classified as a Soft Vehicle and an Unarmed Cargo Vehicle only needs to be assigned once if that same exact classname for the vehicle shows up for a guerilla faction.  
 
 ### AA Infantry
