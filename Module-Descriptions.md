@@ -1,8 +1,10 @@
-## HAL Core
+# Module Descriptions
+
+## HAL Core  
 ### HAL Core
 ### HAL General Settings
 
-## HAL Commanders
+## HAL Commanders  
 ### Ammo Drop Ammo Depot
 ### Commander Behaviour Settings
 ### Commander Objective Settings
@@ -13,21 +15,21 @@
 ### HAL Commander
 ### Include Squads
 
-## HAL Attributes
-## Vehicles RTB Refuel/Rearm/Repair
+## HAL Attributes  
+### Vehicles RTB Refuel/Rearm/Repair
 
-## HAL High Commander (Legacy)
+## HAL High Commander (Legacy)  
 ### High Commander
 ### High Commander Objective
 ### High Commander Settings
 ### High Commander Zone
 
-## HAL Objectives
+## HAL Objectives  
 ### Naval Objective (Simple Mode)
 ### Objective (Legacy Mode)
 ### Objective (Simple Mode)
 
-## HAL Squad Properties
+## HAL Squad Properties  
 ### Always Known Enemy
 ### Always Unknown Enemy
 ### Ammo Drop
@@ -51,17 +53,18 @@
 ### Set Garrison
 ### Transport Only
 
-## HAL Utilities
+## HAL Utilities  
+
 ### Commander Front
 ### Idle Rally Point
 ### Supports Rally Point
 ### Withdrawal Rally Point
 
-## NR6 Tools
+## NR6 Tools  
+
 ### Asset Compiler
 
-## RHQ Modules
-
+## RHQ Modules  
 All of these are prefaced with "HAL RHQ"
 ### AA Infantry
 ### Aircraft
