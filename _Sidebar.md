@@ -12,6 +12,7 @@
 *  [HAL Squad Properties](https://github.com/RockDood/NR6-HAL/wiki/Included-Modules#hal-squad-properties)
 *  [HAL Utilities](https://github.com/RockDood/NR6-HAL/wiki/Included-Modules#hal-utilities)
 *  [NR6 Tools](https://github.com/RockDood/NR6-HAL/wiki/Included-Modules#nr6-tools)
+*  [RHQ Modules](https://github.com/RockDood/NR6-HAL/wiki/Included-Modules#rhq-modules)
 
 # Setup
 * [Setup]()
