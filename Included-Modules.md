@@ -69,7 +69,8 @@ All of these are prefaced with "HAL RHQ". These modules only take what is synchr
 
 This means that a civilian van that gets classified as a Soft Vehicle and an Unarmed Cargo Vehicle only needs to be assigned once if that same exact classname for the vehicle shows up for a guerilla faction.  
 
-*  AA Infantry
+*  AA Infantry  
+Placeholder Text
 *  Aircraft
 *  All Infantry
 *  Ammo Supports
