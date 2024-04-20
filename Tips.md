@@ -18,4 +18,4 @@ HAL works best when it has just a few things to focus on. *Technically,* HAL cou
 
 * ### Trial and Error
 
-If you set everything up and stuff just isn't working as intended, just scrap it and start over. Build it back bit by bit. See what was added that broke HAL's behavior. That is largely how any of the quirks of HAL have been identified and placed in the #bug-reports channel in the [NR6 Discord](https://discord.gg/7z5je2zQGw).
+If you set everything up and stuff just isn't working as intended, just scrap it and start over. Build it back bit by bit. See what was added that broke HAL's behavior. That is largely how any of the quirks of HAL have been identified and placed in the #bug-reports channel in the [NR6 Discord](https://discord.gg/7z5je2zQGw) and the Issues page of this Github Repository.
