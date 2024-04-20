@@ -16,10 +16,15 @@ This module can be used to not necessarily dictate how often certain order types
 *  **_Commander Objective Settings_**  
 This module deals with how HAL it will go about completing their objectives. Mainly with regards to the actual units that get sent or how it will posture itself for attacking or defending it's designated objectives.
 *  **_Commander Personality Settings_**
-*  **_Commander Settings_**
-*  **_Commander Support Settings_**
-*  **_Exclude Squads (Broken)_**
-*  **_HAL Commander_**
+Not much going on with this one. Either you can let it pick a random preset personality by setting `Manual Personality` to Disabled or you can pick a personality from the list. The `Randomized Values` option just takes the underlying values that determines the personality and gives them a good shuffle. It is probably the most volitile option as it could potentially be more extreme variations of the other personalities.
+*  **_Commander Settings_**  
+If the General Settings Module applies to all commanders in the mission, this is similar but for the given commander it is synced to. The main settings from this that should be selected is if you want the commander to `Control All Side Groups` or `Control Sync Groups`. There are two main ways of limiting the control of what HAL has available to it, the main way being to use `Control Sync Groups`. How to use this will be covered in [Basic Setup]().
+*  **_Commander Support Settings_**  
+This, as the name implies, handles support settings for the synced commander. Largely determining what supports the commander has available. If you plan on using supports such as fuel, ammo, or medical. This module can be left alone. It need only be synced to the commander. 
+*  **_Exclude Squads (Broken)_**  
+This module works in tandem with `Control All Side Groups` by removing groups from HAL's control when synced to the group in question and the commander that you don't want them to be controlled by. This module is currently known to prevent HAL from working. It is not to be used for the foreseeable future.
+*  **_HAL Commander_**  
+The brains. Without this, the commander effectively doesn't exist. Main things here is that the maximum number of commanders you can have in a mission is 8. Ensure that all commanders present have a different Leader Letter assignment and ensure that the Leader Side matches the side of the units they have under them. Failing to change the Leader Letter assignment will have leaders overwriting others "leader slot". Failing to confirm what side that leader controls could lead to fratricide.
 *  **_Include Squads_**
 
 ## HAL Attributes  
