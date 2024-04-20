@@ -26,6 +26,7 @@ This module works in tandem with `Control All Side Groups` by removing groups fr
 *  **_HAL Commander_**  
 The brains. Without this, the commander effectively doesn't exist. Main things here is that the maximum number of commanders you can have in a mission is 8. Ensure that all commanders present have a different Leader Letter assignment and ensure that the Leader Side matches the side of the units they have under them. Failing to change the Leader Letter assignment will have leaders overwriting others "leader slot". Failing to confirm what side that leader controls could lead to fratricide.
 *  **_Include Squads_**
+This module will be needed if you are using `Control Sync Groups`. You connect the groups that you want under HAL's control then connect the module to the commander. 
 
 ## HAL Attributes  
 *  **_Vehicles RTB Refuel/Rearm/Repair_**
