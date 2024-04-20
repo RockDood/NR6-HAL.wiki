@@ -4,9 +4,9 @@
 * [FAQ]()
 
 # Module Descriptions
-*  [HAL Attributes](https://github.com/RockDood/NR6-HAL/wiki/Included-Modules#hal-attributes)
-*  [HAL Commanders](https://github.com/RockDood/NR6-HAL/wiki/Included-Modules#hal-commanders)
 *  [HAL Core](https://github.com/RockDood/NR6-HAL/wiki/Included-Modules#hal-core)
+*  [HAL Commanders](https://github.com/RockDood/NR6-HAL/wiki/Included-Modules#hal-commanders)
+*  [HAL Attributes](https://github.com/RockDood/NR6-HAL/wiki/Included-Modules#hal-attributes)
 *  [HAL High Commander](https://github.com/RockDood/NR6-HAL/wiki/Included-Modules#hal-high-commander)
 *  [HAL Objectives](https://github.com/RockDood/NR6-HAL/wiki/Included-Modules#hal-objectives)
 *  [HAL Squad Properties](https://github.com/RockDood/NR6-HAL/wiki/Included-Modules#hal-squad-properties)
