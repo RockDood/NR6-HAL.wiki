@@ -1,5 +1,5 @@
-# Module Descriptions
-
+# Module Descriptions  
+The descriptions for this page are not meant to be all encompassing and explain each and every setting in them. Basic usage of each module is described if there are common things to consider when using that module. More specific uses or in-depth descriptions for modules will be provided in the setup sections where applicable.
 ## HAL Core  
 These two modules are mandatory. HAL is unable to function if these are not present/activated
 *  **_HAL Core_**  
