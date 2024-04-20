@@ -32,15 +32,21 @@ This module will be needed if you are using `Control Sync Groups`. You connect t
 *  **_Vehicles RTB Refuel/Rearm/Repair_**
 
 ## HAL High Commander (Legacy)  
+
+This tries to get commanders to work together to accomplish a set of objectives. Alternatively, it can be used to designate a small area and it can generate its own objectives. Milage may vary when using a HC, but could also lead to very dynamic gameplay when everything is working correctly. If you have trouble getting this to work, try still using two different commanders, but give them the same objectives with a small chance to not be present in the mission. Players will likely not see a functional difference.
 *  **_High Commander_**
 *  **_High Commander Objective_**
 *  **_High Commander Settings_**
 *  **_High Commander Zone_**
 
 ## HAL Objectives  
-*  **_Naval Objective (Simple Mode)_**
-*  **_Objective (Legacy Mode)_**
+These are simply markers to designate objective locations for HAL.
+*  **_Naval Objective (Simple Mode)_**  
+These technically work, however ARMA AI doesn't really handle Naval warfare very well beyond the occasional boat patrol.
+*  **_Objective (Legacy Mode)_**  
+This module uses the Objective code for RHAL. Capped at only 4 objectives per commander, using these modules in addition to using the Legacy Mode setting on the associated commander can allow for some additional functionality such as Commander Relocation and the ability to attack All [objectives] At Once (AAO).
 *  **_Objective (Simple Mode)_**
+This module uses the Objective code for NRHAL. You are not capped to a limited number of objectives using this one, though keep in mind that the more objective you have on a map, the more units you may need to have available for HAL to use which could lead to lengthy order cycle delays or HAL being spread extremely thin.
 
 ## HAL Squad Properties  
 *  **_Always Known Enemy_**
@@ -67,15 +73,34 @@ This module will be needed if you are using `Control Sync Groups`. You connect t
 *  **_Transport Only_**
 
 ## HAL Utilities  
-
 *  **_Commander Front_**
 *  **_Idle Rally Point_**
 *  **_Supports Rally Point_**
 *  **_Withdrawal Rally Point_**
 
-## NR6 Tools  
+## NR6 Air Reinforcements  
+*  **_Mode A_**
+*  **_Mode B_**
+*  **_Mode C_**
 
+## NR6 Civilians  
+*  **_ALICE 2 (OA PORT)
+
+## NR6 Forces
+*  **_Reinforcements_**
+*  **_Spawn Forces_**
+
+## NR6 Site Markers
+*  **_Dynamic Marker_**
+
+## NR6 Sites
+*  **_Sites_**
+
+## NR6 Tools  
 *  **_Asset Compiler_**
+
+## NR6 ZBE Caching
+*  **_Caching System_**
 
 ## RHQ Modules  
 All of these are prefaced with "HAL RHQ". These modules only take what is synchronized with them and adds them to their associated array so that all HAL commanders in the mission are aware of unit/vehicle capabilities. They work off of entity classname. A vehicle/unit only needs to be assigned once regardless of side *unless the vehicle/unit has a different name for the given side.  
