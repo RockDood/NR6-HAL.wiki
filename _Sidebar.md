@@ -16,5 +16,5 @@
 
 # Setup
 * [Basic](https://github.com/RockDood/NR6-HAL/wiki/)
-* [Support Services](https://github.com/RockDood/NR6-HAL/wiki/)
+* [Support Services](https://github.com/RockDood/NR6-HAL/wiki/Support-Configurations)
 * [Advanced](https://github.com/RockDood/NR6-HAL/wiki/)
