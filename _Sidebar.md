@@ -15,6 +15,6 @@
 *  [RHQ Modules](https://github.com/RockDood/NR6-HAL/wiki/Included-Modules#rhq-modules)
 
 # Setup
-* [Basic](https://github.com/RockDood/NR6-HAL/wiki/)
+* [Basic](https://github.com/RockDood/NR6-HAL/wiki/Basic-Setup)
 * [Support Services](https://github.com/RockDood/NR6-HAL/wiki/Support-Configurations)
-* [Advanced](https://github.com/RockDood/NR6-HAL/wiki/)
+* [Advanced](https://github.com/RockDood/NR6-HAL/wiki/Advanced-Setup)
